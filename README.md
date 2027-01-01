@@ -5,6 +5,7 @@ TUS'a hazırlananlar için ücretsiz çalışma uygulaması: **https://acik-tus.
 - Sınav tarihine ve günlük saatine göre çalışma planı
 - 1000 özgün soru, açıklamalı ve zorluk etiketli, çoğu vaka sorusu
 - 100 soruluk 10 hazır deneme
+- 533 spot bilgi kartı ve akılda tutma notları: https://acik-tus.github.io/kartlar/
 - Aralıklı tekrar, deneme netleri ve yanlış defteri
 - Üyelik, reklam ve izleme yok. Veriler yalnızca kullanan kişinin cihazında durur. İnternetsiz de çalışır.
 
